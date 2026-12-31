@@ -1,0 +1,5 @@
+username,password,expected
+Admin,admin123,valid
+invalid_user,wrong_password,invalid
+Admin,wrong_password,invalid
+,admin123,invalid
